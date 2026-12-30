@@ -1,0 +1,367 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Barlow Condensed", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-gold: #f5b800;
+  --color-gold-hover: #e0a800;
+  --color-espresso: #0f0c08;
+  --color-cream: #faf6f0;
+  --color-sand: #f1eae0;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #faf6f0;
+    color: #1a1510;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pageEnter {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes floatCornerA {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-6deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(-4deg);
+  }
+}
+
+@keyframes floatCornerB {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(2deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(4deg);
+  }
+}
+
+@keyframes floatCornerC {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(6px) rotate(-1deg);
+  }
+}
+
+@keyframes floatSlow {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes emberGlow {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes sparkPulse {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25);
+  }
+}
+
+@keyframes bannerParticleFloat {
+  0%,
+  100% {
+    opacity: 0.35;
+    transform: translate3d(0, 0, 0) scale(0.9);
+  }
+  50% {
+    opacity: 0.95;
+    transform: translate3d(8px, -16px, 0) scale(1.25);
+  }
+}
+
+@keyframes lampPullSwing {
+  0% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(14px) rotate(-3deg);
+  }
+  55% {
+    transform: translateY(2px) rotate(2.5deg);
+  }
+  80% {
+    transform: translateY(0px) rotate(-1deg);
+  }
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+}
+
+@keyframes drawerSlideLeft {
+  from {
+    opacity: 0;
+    transform: translateX(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes modalPopIn {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes cartBump {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.16);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes spotlightSweep {
+  0% {
+    opacity: 0.94;
+    transform: rotate(-48deg) scale(1.38);
+  }
+  52% {
+    opacity: 0.75;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(155deg) scale(1.1);
+  }
+}
+
+@keyframes spotlightReveal {
+  0% {
+    opacity: 0.4;
+    transform: scale(1.08);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes orbitDrift {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-hero-enter {
+  animation: heroEnter 540ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-enter-delay-1 {
+  animation: heroEnter 540ms cubic-bezier(0.22, 1, 0.36, 1) 90ms both;
+}
+
+.animate-hero-enter-delay-2 {
+  animation: heroEnter 540ms cubic-bezier(0.22, 1, 0.36, 1) 170ms both;
+}
+
+.animate-page-enter {
+  animation: pageEnter 380ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.animate-float-corner-a {
+  animation: floatCornerA 5.2s ease-in-out infinite;
+}
+
+.animate-float-corner-b {
+  animation: floatCornerB 5.8s ease-in-out infinite;
+}
+
+.animate-float-corner-c {
+  animation: floatCornerC 6.2s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.8s ease-in-out infinite;
+}
+
+.animate-ember-glow {
+  animation: emberGlow 4.5s ease-in-out infinite;
+}
+
+.animate-spark {
+  animation: sparkPulse 2.8s ease-in-out infinite;
+}
+
+.animate-banner-particle {
+  animation: bannerParticleFloat 5.5s ease-in-out infinite;
+}
+
+.animate-lamp-pull {
+  animation: lampPullSwing 520ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-drawer-in {
+  animation: drawerSlideLeft 280ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-modal-in {
+  animation: modalPopIn 250ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-cart-bump {
+  animation: cartBump 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.animate-marquee {
+  animation: marqueeScroll 28s linear infinite;
+}
+
+.animate-spotlight-sweep {
+  animation: spotlightSweep 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-spotlight-reveal {
+  animation: spotlightReveal 540ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-orbit-drift {
+  animation: orbitDrift 28s linear infinite;
+}
+
+/* Specular shimmer button effect */
+.btn-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-110%) skewX(-18deg);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.38) 50%,
+    transparent 100%
+  );
+  transition: transform 520ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+.btn-shimmer:hover::after {
+  transform: translateX(115%) skewX(-18deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-enter,
+  .animate-hero-enter-delay-1,
+  .animate-hero-enter-delay-2,
+  .animate-page-enter,
+  .animate-float-corner-a,
+  .animate-float-corner-b,
+  .animate-float-corner-c,
+  .animate-float-slow,
+  .animate-ember-glow,
+  .animate-spark,
+  .animate-banner-particle,
+  .animate-lamp-pull,
+  .animate-drawer-in,
+  .animate-modal-in,
+  .animate-cart-bump,
+  .animate-marquee,
+  .animate-spotlight-sweep,
+  .animate-spotlight-reveal,
+  .animate-orbit-drift {
+    animation: none !important;
+  }
+  .btn-shimmer::after {
+    display: none !important;
+  }
+}
+
+/* Custom subtle warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf6f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d5cab8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #f5b800;
+}

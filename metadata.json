@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Paradise — Stone-Baked Pizza & Fast Food",
+  "description": "Order hot stone-baked pizzas, loaded combos, crispy burgers, cheesy baked pasta, and fresh wraps from Pizza Paradise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
